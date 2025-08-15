@@ -1,0 +1,4 @@
+  // debug code //
+    global $wp_query;
+    $vars = $wp_query->query_vars;
+    error_log('Query Var ->' . print_r($vars, true));
